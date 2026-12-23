@@ -1,0 +1,4 @@
+﻿  lab18.c
+C:\Users\dexst\OneDrive\Desktop\lab18\lab18.c(119,12): warning C4244: return: преобразование "double" в "float", возможна потеря данных
+C:\Users\dexst\OneDrive\Desktop\lab18\lab18.c(139,15): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  lab18.vcxproj -> C:\Users\dexst\OneDrive\Desktop\lab18\x64\Debug\lab18.exe
